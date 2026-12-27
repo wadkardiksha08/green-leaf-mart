@@ -1,0 +1,18 @@
+# Secrets (NEVER push API keys!)
+.env
+**/.env
+
+# Dependencies & virtual env
+node_modules/
+**/node_modules/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+
+# Build outputs
+dist/
+**/dist/
+
+# Large model weights (GitHub rejects files >100MB)
+backend/model/*.pth
